@@ -1,0 +1,32 @@
+#ff-block {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 2147483647 !important;
+  background: #1c1e21 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 40px 24px !important;
+  box-sizing: border-box !important;
+}
+.ff-inner {
+  text-align: center; max-width: 460px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+}
+.ff-emoji { font-size: 62px; margin-bottom: 18px; line-height: 1; }
+.ff-title { font-size: 24px; font-weight: 800; color: #e4e6ea; margin-bottom: 10px; }
+.ff-desc  { font-size: 15px; color: #8a8d91; line-height: 1.8; margin-bottom: 26px; }
+.ff-btns  { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+.ff-btn {
+  display: inline-block; padding: 12px 26px;
+  background: #1877f2; color: #fff !important;
+  border-radius: 24px; font-size: 14px; font-weight: 700;
+  text-decoration: none !important;
+  box-shadow: 0 4px 18px rgba(24,119,242,.35);
+  transition: background .2s;
+}
+.ff-btn:hover  { background: #1463cc !important; }
+.ff-btn2       { background: #3a3b3c !important; box-shadow: none; }
+.ff-btn2:hover { background: #4e4f50 !important; }
+[data-pagelet="Stories"],[aria-label="Stories"],[data-pagelet*="Story"],
+[data-pagelet*="Sponsored"],[aria-label*="Sponsored"] { display:none!important; }
